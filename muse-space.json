@@ -1,0 +1,15 @@
+{
+  "spec": "1",
+  "name": "画像工坊",
+  "version": "1.0.0",
+  "category": "自媒体",
+  "tags": [
+    "生图",
+    "提示词",
+    "画像",
+    "画廊"
+  ],
+  "summary": "拨选项推滑块，提示词实时成形，一键生成并收藏画像。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png"
+}

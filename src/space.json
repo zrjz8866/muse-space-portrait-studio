@@ -1,0 +1,8 @@
+{
+  "description": "「画像工房」生图工作台空间：用选项和滑块调节角色、服装、表情、姿势、背景与画风并保存作品，附可直接复用的提示词。",
+  "entry": "client/dist/index.html",
+  "name": "画像工房",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "hua-xiang-gong-fang"
+}
